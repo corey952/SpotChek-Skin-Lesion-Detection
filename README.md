@@ -1,0 +1,1 @@
+# SpotChek-Skin-Lesion-Detection
